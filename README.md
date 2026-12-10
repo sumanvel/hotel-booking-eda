@@ -70,11 +70,6 @@ The analysis uses Python and its data analysis and visualization libraries to ex
 - Booking lead time and customer segments provide useful dimensions for cancellation analysis.
 - Seasonal booking patterns help identify variations in hotel demand.
 
-## Repository Contents
-- `notebooks/` – Jupyter Notebook containing the complete analysis.
-- `reports/` – Detailed project report.
-- `presentations/` – Project presentation.
-- `data/` – Dataset, if redistribution is permitted.
 
 ## Author
 Suman Shakthivel T V
